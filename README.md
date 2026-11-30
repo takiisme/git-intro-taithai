@@ -25,5 +25,7 @@ Now we change it from online.
 
 Markdown cheatsheet: [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet)
 
+# personal information
+You find personal information [here](about.md).
 
 -a note for the footer
