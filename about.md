@@ -3,4 +3,4 @@
 
 I am a secretive person, so no information that ...
 
-hTis is an adddditional senctence.
+This is an additional sentence.
