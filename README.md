@@ -28,4 +28,6 @@ Markdown cheatsheet: [Markdown Cheatsheet](https://github.com/adam-p/markdown-he
 # personal information
 You find personal information [here](about.md).
 
+Copilot part - Watched because no paid plain :<
+
 -a note for the footer
